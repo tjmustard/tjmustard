@@ -1,28 +1,23 @@
-# Thomas J L Mustard Ph.D.
+# Thomas J L Mustard, Ph.D.
 
-**Staff Technical Product Manager · AI · Computational Science · Drug Discovery**
+Computational chemist. Associate Director of Product Management at Terray Therapeutics.
 
-I translate deep computational science into enterprise-ready AI products.
-I'm a chemist turned computational scientist, turned Technical Product Manager.
+I build open-source tools for computational chemistry and for engineering with AI agents.
 
-### 🛠 What I'm Building
+## Computational chemistry
 
-- **Agentic AI Platform**: Multi-agent orchestration and autonomous scientific workflows at [SandboxAQ](https://www.sandboxaq.com/), serving both drug and materials discovery.
-- **Model Context Protocol (MCP)**: Positioning proprietary Large Quantitative Models as specialized domain tools that foundational LLMs (Anthropic, Gemini, OpenAI) call dynamically.
-- **Drug Discovery UX**: Chat interfaces enabling medicinal chemists to execute complex multi-step computational workflows through natural language.
-- **AI-Powered IP Workflows**: Automated invention disclosure pipelines that compress 2-week manual processes into sub-1-day automated ones.
+- **[OIN-SMILES](https://github.com/tjmustard/OIN-SMILES)**: lossless XYZ ↔ SMILES conversion for transition metal complexes, keeping geometry, hapticity and stereochemistry.
+- **[Eta-TSOpt](https://github.com/tjmustard/Eta-TSOpt)**: transition state search: guess generation, saddle-point optimization and benchmarking.
+- **[Eta-RxnCat](https://github.com/tjmustard/Eta-RxnCat)**: reaction mechanisms for homogeneous and organocatalysis, written as graphs of states and transition states.
+- **[Eta_Scripts](https://github.com/tjmustard/Eta_Scripts)**: the grad school scripts for building and reading computational job files (2010–2015).
 
-### 🔬 Technical Background
+## Agentic engineering
 
-- **Ph.D. in Chemistry** — Oregon State University. Thesis on automating organometallic catalysis mechanism elucidation via DFT.
-- **Schrödinger (2015–2025)**: Built and launched **AutoRW**, the flagship automated catalyst screening product. Democratized a workflow previously accessible to fewer than 100 specialists worldwide; enterprise deployments screen 2,000+ catalysts/year at ~12× cost efficiency vs. experiment.
-- **Computational methods**: DFT, Molecular Dynamics, Free Energy Perturbation, multiscale simulation, QSAR/QSPR.
-- **3 patents pending** and 13+ peer-reviewed publications in JACS, ACS Catalysis, Nature Communications, and Angewandte Chemie.
-
-### 📚 Research & Interests
-
-I maintain a public record of my scientific work — publications, citations, and co-author networks — via [ORCID](https://orcid.org/0000-0002-4854-5494) and [Google Scholar](https://scholar.google.com/citations?user=brbqkC8AAAAJ&hl=en). Current research interests sit at the intersection of agentic AI, quantum chemistry, and the automation of the drug and materials DMTA cycle.
+- **[HACF](https://github.com/tjmustard/Hypergraph-Agentic-Coding-Framework)**: specify, attack, resolve, build and audit software with AI agents, one stage at a time.
+- **[eta-skills](https://github.com/tjmustard/eta-skills)**: agent skills for research planning, software design, writing and agent evaluation.
+- **[Metis](https://github.com/tjmustard/metis-hakf)**: a knowledge factory that gates claims before agents act on them.
 
 ---
 
-📫 [tjlm.mustardfamily.com](https://tjlm.mustardfamily.com) | [LinkedIn](https://www.linkedin.com/in/tjmustard/) | [ORCID](https://orcid.org/0000-0002-4854-5494) | [Google Scholar](https://scholar.google.com/citations?user=brbqkC8AAAAJ&hl=en)
+[Website](https://tjlm.mustardfamily.com) · [Publications (ORCID)](https://orcid.org/0000-0002-4854-5494) · [Google Scholar](https://scholar.google.com/citations?user=brbqkC8AAAAJ&hl=en) · [LinkedIn](https://www.linkedin.com/in/tjmustard/)
+
